@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andy's Present</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Contenedor de nieve
+    <div id="snow-container"></div> -->
+
+    <!-- Pantalla de Inicio -->
+    <div id="intro-screen" class="screen active">
+        <div class="pixel-box">
+            <div class="trees-animation">
+                <span class="tree">🌲</span>
+                <span class="tree">🎄</span>
+                <span class="tree">🌲</span>
+            </div>
+            <h1 class="glitch" data-text="FELIZ NAVIDAD, ANDY">FELIZ NAVIDAD ANDY</h1>
+            <p class="subtitle">Un regalito especial para alguien especial</p>
+            <div class="start-container">
+                <button id="start-btn" class="pixel-btn start-btn">
+                    <span class="btn-text">START</span>
+                </button>
+            </div>
+            <p class="instruction"><3333</p>
+        </div>
+    </div>
+
+    <!-- Pantalla del Bosque -->
+    <div id="forest-screen" class="screen">
+        <div class="forest-container">
+            <h2 class="forest-title">EL ÁRBOL QUE CRECIÓ CONTIGO...</h2>
+            <p class="forest-subtitle"> (espero que se entienda u.u)</p>
+            
+            <!-- Barra de progreso -->
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+
+            <!-- Contenedor de mensajes -->
+            <div id="message-container" class="message-box">
+                <h3 id="message-title" class="message-title"></h3>
+                <p id="message-content" class="message-content"></p>
+            </div>
+
+            <!-- Botones de navegación 
+            <div class="nav-buttons">
+                <button id="next-btn" class="pixel-btn nav-btn">
+                    SIGUIENTE ►
+                </button>
+            </div> -->
+            <div class="nav-buttons">
+                 <button id="back-btn" class="pixel-btn back-btn">
+                    ◄
+                </button>
+
+                <button id="next-btn" class="pixel-btn nav-btn">
+                     SIGUIENTE
+                </button>
+            </div>
+
+
+            <!-- Contador de spots -->
+            <div class="spot-counter">
+                <span id="current-spot">1</span> / <span id="total-spots">4</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla Final -->
+    <div id="final-screen" class="screen">
+        <div class="final-container pixel-box">
+            <h2 class="final-title pulse">TU REGALITO</h2>
+            
+            <!-- Área de la imagen -->
+            <div class="gift-frame">
+                <img id="gift-image" src="fotito.png" alt="Tu regalito" class="gift-img">
+            </div>
+
+            <p class="final-message">
+                Gracias por existir y por hacerme sentir tan especial.<br>
+                Aunque la distancia nos separe, este pequeño regalo<br>
+                digital es mi forma de decirte que pienso en ti.<br>
+                Espero que te guste.<br>
+                ¡Feliz Navidad!
+            </p>
+
+            <button id="download-btn" class="pixel-btn download-btn pulse">
+                DESCARGALO AQUÍ
+            </button>
+
+            <div class="signature">
+                <p>Con cariño, te quiere Marielby<3 </p>
+            </div>
+            
+
+            <button id="home-btn" class="pixel-btn home-btn">
+                INICIO
+            </button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+<video id="bg-video" autoplay muted loop playsinline>
+    <source src="woods.mp4" type="video/mp4">
+</video>
+
+<div id="fireflies"></div>
+
+</html>
